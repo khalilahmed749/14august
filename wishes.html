@@ -1,0 +1,864 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Wall of Wishes - Pakistan Independence Day | Pakistan Zindabad</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Share your Independence Day wishes and greetings for Pakistan. Join thousands of patriots in celebrating 14 August with heartfelt messages.">
+    <meta name="keywords" content="Pakistan Independence Day wishes, 14 August greetings, Pakistan Zindabad messages, patriotic wishes">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i class="fas fa-flag me-2 text-warning"></i>
+                <span class="fw-bold">Pakistan Zindabad</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="fas fa-home me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="history.html">
+                            <i class="fas fa-clock me-1"></i>History
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="leaders.html">
+                            <i class="fas fa-users me-1"></i>Leaders
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="symbols.html">
+                            <i class="fas fa-star me-1"></i>Symbols
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">
+                            <i class="fas fa-images me-1"></i>Gallery
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="wishes.html">
+                            <i class="fas fa-heart me-1"></i>Wishes
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="quiz.html">
+                            <i class="fas fa-question-circle me-1"></i>Quiz
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-envelope me-1"></i>Contact
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-outline-warning btn-sm ms-2" id="themeToggle">
+                            <i class="fas fa-moon" id="themeIcon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header bg-success text-white py-5 mt-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-3">Wall of Wishes</h1>
+                    <p class="lead mb-0">Share your Independence Day greetings with fellow Pakistanis</p>
+                    <p class="urdu-text text-warning mt-2">نیک خواہشات کی دیوار</p>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <i class="fas fa-heart fa-5x text-warning"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wish Form Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <div class="wish-form-container">
+                        <h2 class="text-center mb-4">Share Your Independence Day Wish</h2>
+                        <p class="text-center text-muted mb-4 urdu-text">اپنی نیک خواہشات شیئر کریں</p>
+                        
+                        <form class="wish-form" id="wishForm">
+                            <div class="row">
+                                <div class="col-md-6 mb-3">
+                                    <label for="wishName" class="form-label">
+                                        <i class="fas fa-user me-2"></i>Your Name
+                                    </label>
+                                    <input type="text" class="form-control" id="wishName" placeholder="Enter your name" required>
+                                </div>
+                                <div class="col-md-6 mb-3">
+                                    <label for="wishCity" class="form-label">
+                                        <i class="fas fa-map-marker-alt me-2"></i>City
+                                    </label>
+                                    <input type="text" class="form-control" id="wishCity" placeholder="Your city" required>
+                                </div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="wishLanguage" class="form-label">
+                                    <i class="fas fa-language me-2"></i>Language
+                                </label>
+                                <select class="form-select" id="wishLanguage" required>
+                                    <option value="">Select language</option>
+                                    <option value="english">English</option>
+                                    <option value="urdu">Urdu</option>
+                                    <option value="both">Both</option>
+                                </select>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="wishMessage" class="form-label">
+                                    <i class="fas fa-heart me-2"></i>Your Independence Day Wish
+                                </label>
+                                <textarea class="form-control" id="wishMessage" rows="4" placeholder="Share your heartfelt Independence Day message for Pakistan..." required></textarea>
+                                <div class="form-text">Express your love for Pakistan and wishes for the nation</div>
+                            </div>
+                            
+                            <div class="mb-3">
+                                <label for="wishCategory" class="form-label">
+                                    <i class="fas fa-tag me-2"></i>Category
+                                </label>
+                                <select class="form-select" id="wishCategory" required>
+                                    <option value="">Select category</option>
+                                    <option value="patriotic">Patriotic</option>
+                                    <option value="prayer">Prayer/Dua</option>
+                                    <option value="hope">Hope & Dreams</option>
+                                    <option value="gratitude">Gratitude</option>
+                                    <option value="unity">Unity & Peace</option>
+                                    <option value="progress">Progress & Development</option>
+                                </select>
+                            </div>
+                            
+                            <div class="text-center">
+                                <button type="submit" class="btn btn-success btn-lg">
+                                    <i class="fas fa-paper-plane me-2"></i>Share Your Wish
+                                </button>
+                            </div>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Wishes Feed Section -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-12">
+                    <div class="wishes-header text-center mb-5">
+                        <h2 class="display-5 fw-bold text-success">
+                            <i class="fas fa-comments me-3"></i>Live Wishes Feed
+                        </h2>
+                        <p class="lead text-muted">Join thousands of Pakistanis sharing their Independence Day wishes</p>
+                        <div class="wishes-stats">
+                            <span class="badge bg-success fs-6 me-3">
+                                <i class="fas fa-heart me-1"></i><span id="totalWishes">1,247</span> Wishes
+                            </span>
+                            <span class="badge bg-warning text-dark fs-6">
+                                <i class="fas fa-globe me-1"></i><span id="totalCities">89</span> Cities
+                            </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Filter Options -->
+            <div class="row mb-4">
+                <div class="col-12">
+                    <div class="wishes-filters text-center">
+                        <button class="btn btn-outline-success active me-2 mb-2" data-filter="all">
+                            <i class="fas fa-th me-1"></i>All Wishes
+                        </button>
+                        <button class="btn btn-outline-success me-2 mb-2" data-filter="patriotic">
+                            <i class="fas fa-flag me-1"></i>Patriotic
+                        </button>
+                        <button class="btn btn-outline-success me-2 mb-2" data-filter="prayer">
+                            <i class="fas fa-pray me-1"></i>Prayers
+                        </button>
+                        <button class="btn btn-outline-success me-2 mb-2" data-filter="hope">
+                            <i class="fas fa-star me-1"></i>Hope
+                        </button>
+                        <button class="btn btn-outline-success me-2 mb-2" data-filter="unity">
+                            <i class="fas fa-handshake me-1"></i>Unity
+                        </button>
+                    </div>
+                </div>
+            </div>
+            
+            <!-- Wishes Grid -->
+            <div class="wishes-grid" id="wishesGrid">
+                <!-- Sample wishes will be populated here -->
+            </div>
+            
+            <!-- Load More Button -->
+            <div class="text-center mt-5">
+                <button class="btn btn-outline-success btn-lg" id="loadMoreWishes">
+                    <i class="fas fa-plus me-2"></i>Load More Wishes
+                </button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Wishes Section -->
+    <section class="py-5 bg-success text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold">
+                        <i class="fas fa-star me-3"></i>Featured Wishes
+                    </h2>
+                    <p class="lead">Heartfelt messages that touched our hearts</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="featured-wish">
+                        <div class="wish-content">
+                            <p class="wish-text">"Pakistan Zindabad! May our beloved country continue to prosper and shine as a beacon of hope, unity, and progress for generations to come."</p>
+                            <p class="wish-text-urdu urdu-text">"پاکستان زندہ باد! ہمارا پیارا ملک ترقی کرتا رہے اور آنے والی نسلوں کے لیے امید کا چراغ بنا رہے۔"</p>
+                        </div>
+                        <div class="wish-author">
+                            <i class="fas fa-user-circle me-2"></i>
+                            <strong>Ahmad Hassan</strong> from Lahore
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="featured-wish">
+                        <div class="wish-content">
+                            <p class="wish-text">"On this Independence Day, I pray for peace, prosperity, and unity in Pakistan. May we always remember the sacrifices of our heroes."</p>
+                            <p class="wish-text-urdu urdu-text">"اس یوم آزادی پر، میں پاکستان میں امن، خوشحالی اور اتحاد کے لیے دعا کرتا ہوں۔"</p>
+                        </div>
+                        <div class="wish-author">
+                            <i class="fas fa-user-circle me-2"></i>
+                            <strong>Fatima Khan</strong> from Karachi
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="featured-wish">
+                        <div class="wish-content">
+                            <p class="wish-text">"Happy Independence Day! Let's work together to make Pakistan a country where every citizen can live with dignity and pride."</p>
+                            <p class="wish-text-urdu urdu-text">"یوم آزادی مبارک! آئیے مل کر پاکستان کو ایک ایسا ملک بنائیں جہاں ہر شہری عزت سے زندگی گزار سکے۔"</p>
+                        </div>
+                        <div class="wish-author">
+                            <i class="fas fa-user-circle me-2"></i>
+                            <strong>Ali Raza</strong> from Islamabad
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-warning">Pakistan Zindabad</h5>
+                    <p class="urdu-text mb-2">ایمان، اتحاد، قربانی</p>
+                    <p class="text-white-50">Faith, Unity, Discipline</p>
+                    <p class="text-white-50">Celebrating 78 years of independence and freedom.</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-warning">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="history.html" class="text-white-50 text-decoration-none">History</a></li>
+                        <li><a href="leaders.html" class="text-white-50 text-decoration-none">Leaders</a></li>
+                        <li><a href="symbols.html" class="text-white-50 text-decoration-none">Symbols</a></li>
+                        <li><a href="gallery.html" class="text-white-50 text-decoration-none">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-warning">Connect With Us</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-warning me-3"><i class="fab fa-facebook fa-2x"></i></a>
+                        <a href="#" class="text-warning me-3"><i class="fab fa-twitter fa-2x"></i></a>
+                        <a href="#" class="text-warning me-3"><i class="fab fa-instagram fa-2x"></i></a>
+                        <a href="#" class="text-warning"><i class="fab fa-youtube fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 text-white-50">&copy; 2025 Pakistan Independence Day Website. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0 text-white-50">Made with <i class="fas fa-heart text-danger"></i> for Pakistan</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+    
+    <!-- Wishes page specific styles and scripts -->
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, var(--pakistan-green), var(--dark-green));
+        }
+        
+        .wish-form-container {
+            background: var(--pakistan-white);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px var(--shadow-light);
+            border: 1px solid rgba(0, 102, 0, 0.1);
+        }
+        
+        .wish-form .form-control,
+        .wish-form .form-select {
+            border-radius: 10px;
+            border: 2px solid #e9ecef;
+            padding: 12px 15px;
+            transition: all 0.3s ease;
+        }
+        
+        .wish-form .form-control:focus,
+        .wish-form .form-select:focus {
+            border-color: var(--pakistan-green);
+            box-shadow: 0 0 0 0.2rem rgba(0, 102, 0, 0.25);
+        }
+        
+        .wish-form .btn {
+            border-radius: 25px;
+            padding: 12px 30px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .wish-form .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px var(--shadow-medium);
+        }
+        
+        .wishes-stats .badge {
+            padding: 10px 15px;
+            border-radius: 20px;
+            font-weight: 500;
+        }
+        
+        .wishes-filters button {
+            transition: all 0.3s ease;
+            border-radius: 25px;
+            font-weight: 500;
+        }
+        
+        .wishes-filters button.active,
+        .wishes-filters button:hover {
+            background-color: var(--pakistan-green);
+            border-color: var(--pakistan-green);
+            color: white;
+            transform: translateY(-2px);
+        }
+        
+        .wishes-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(350px, 1fr));
+            gap: 1.5rem;
+            margin-top: 2rem;
+        }
+        
+        .wish-card {
+            background: var(--pakistan-white);
+            border-radius: 15px;
+            padding: 1.5rem;
+            box-shadow: 0 5px 15px var(--shadow-light);
+            transition: all 0.3s ease;
+            border-left: 4px solid var(--pakistan-green);
+            position: relative;
+            overflow: hidden;
+        }
+        
+        .wish-card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 15px 35px var(--shadow-medium);
+        }
+        
+        .wish-card::before {
+            content: '';
+            position: absolute;
+            top: 0;
+            right: 0;
+            width: 50px;
+            height: 50px;
+            background: linear-gradient(45deg, var(--pakistan-green), var(--gold));
+            opacity: 0.1;
+            border-radius: 0 15px 0 50px;
+        }
+        
+        .wish-header {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-bottom: 1rem;
+        }
+        
+        .wish-author {
+            display: flex;
+            align-items: center;
+            font-weight: 600;
+            color: var(--pakistan-green);
+        }
+        
+        .wish-category {
+            background: var(--pakistan-green);
+            color: white;
+            padding: 4px 12px;
+            border-radius: 15px;
+            font-size: 0.8rem;
+            font-weight: 500;
+        }
+        
+        .wish-message {
+            color: #333;
+            line-height: 1.6;
+            margin-bottom: 1rem;
+            font-style: italic;
+        }
+        
+        .wish-message.urdu-text {
+            font-family: 'Noto Nastaliq Urdu', serif;
+            font-size: 1.1rem;
+            text-align: right;
+            margin-top: 0.5rem;
+            color: var(--pakistan-green);
+        }
+        
+        .wish-footer {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            margin-top: 1rem;
+            padding-top: 1rem;
+            border-top: 1px solid #eee;
+        }
+        
+        .wish-location {
+            color: #666;
+            font-size: 0.9rem;
+        }
+        
+        .wish-time {
+            color: #999;
+            font-size: 0.8rem;
+        }
+        
+        .wish-actions {
+            display: flex;
+            gap: 10px;
+        }
+        
+        .wish-actions button {
+            background: none;
+            border: none;
+            color: #666;
+            transition: all 0.3s ease;
+            padding: 5px 10px;
+            border-radius: 15px;
+        }
+        
+        .wish-actions button:hover {
+            background: var(--pakistan-green);
+            color: white;
+        }
+        
+        .featured-wish {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        
+        .featured-wish:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        .featured-wish .wish-text {
+            font-style: italic;
+            margin-bottom: 1rem;
+            line-height: 1.6;
+        }
+        
+        .featured-wish .wish-text-urdu {
+            font-size: 1.1rem;
+            margin-bottom: 1.5rem;
+            opacity: 0.9;
+        }
+        
+        .featured-wish .wish-author {
+            color: var(--gold);
+            font-weight: 600;
+        }
+        
+        @media (max-width: 768px) {
+            .wish-form-container {
+                padding: 2rem;
+            }
+            
+            .wishes-grid {
+                grid-template-columns: 1fr;
+                gap: 1rem;
+            }
+            
+            .wish-card {
+                padding: 1rem;
+            }
+            
+            .featured-wish {
+                padding: 1.5rem;
+            }
+        }
+        
+        /* Animation for new wishes */
+        .wish-card.new-wish {
+            animation: slideInUp 0.5s ease-out;
+        }
+        
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+    
+    <script>
+        // Sample wishes data
+        const sampleWishes = [
+            {
+                id: 1,
+                name: "Sarah Ahmed",
+                city: "Lahore",
+                category: "patriotic",
+                message: "Pakistan Zindabad! May our green and white flag always fly high with pride and honor.",
+                urduMessage: "پاکستان زندہ باد! ہمارا سبز اور سفید پرچم ہمیشہ فخر سے لہرائے۔",
+                language: "both",
+                time: "2 hours ago"
+            },
+            {
+                id: 2,
+                name: "Muhammad Ali",
+                city: "Karachi",
+                category: "prayer",
+                message: "May Allah bless Pakistan with peace, prosperity, and unity. Ameen!",
+                urduMessage: "اللہ پاکستان کو امن، خوشحالی اور اتحاد سے نوازے۔ آمین!",
+                language: "both",
+                time: "3 hours ago"
+            },
+            {
+                id: 3,
+                name: "Ayesha Khan",
+                city: "Islamabad",
+                category: "hope",
+                message: "Happy Independence Day! Let's work together for a brighter future for our children.",
+                language: "english",
+                time: "4 hours ago"
+            },
+            {
+                id: 4,
+                name: "Hassan Raza",
+                city: "Peshawar",
+                category: "unity",
+                message: "Unity, faith, and discipline - the pillars that make Pakistan strong. Pakistan Zindabad!",
+                urduMessage: "اتحاد، ایمان اور نظم - یہ وہ ستون ہیں جو پاکستان کو مضبوط بناتے ہیں۔",
+                language: "both",
+                time: "5 hours ago"
+            },
+            {
+                id: 5,
+                name: "Zainab Malik",
+                city: "Quetta",
+                category: "gratitude",
+                message: "Grateful for the sacrifices of our heroes. Their legacy lives on in our hearts.",
+                language: "english",
+                time: "6 hours ago"
+            },
+            {
+                id: 6,
+                name: "Omar Sheikh",
+                city: "Multan",
+                category: "patriotic",
+                message: "From the mountains of the north to the shores of the south, Pakistan is beautiful!",
+                urduMessage: "شمال کے پہاڑوں سے لے کر جنوب کے ساحلوں تک، پاکستان خوبصورت ہے!",
+                language: "both",
+                time: "7 hours ago"
+            }
+        ];
+        
+        let currentWishes = [...sampleWishes];
+        let filteredWishes = [...sampleWishes];
+        let currentFilter = 'all';
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            // Initialize wishes display
+            displayWishes(filteredWishes);
+            
+            // Wish form handling
+            const wishForm = document.getElementById('wishForm');
+            wishForm.addEventListener('submit', function(e) {
+                e.preventDefault();
+                
+                const formData = {
+                    name: document.getElementById('wishName').value,
+                    city: document.getElementById('wishCity').value,
+                    language: document.getElementById('wishLanguage').value,
+                    message: document.getElementById('wishMessage').value,
+                    category: document.getElementById('wishCategory').value
+                };
+                
+                // Add new wish
+                addNewWish(formData);
+                
+                // Show success message
+                if (window.PakistanWebsite && window.PakistanWebsite.showNotification) {
+                    window.PakistanWebsite.showNotification(
+                        `Thank you ${formData.name}! Your Independence Day wish has been shared.`,
+                        'success'
+                    );
+                }
+                
+                // Reset form
+                this.reset();
+            });
+            
+            // Filter handling
+            const filterButtons = document.querySelectorAll('.wishes-filters button');
+            filterButtons.forEach(button => {
+                button.addEventListener('click', function() {
+                    // Remove active class from all buttons
+                    filterButtons.forEach(btn => btn.classList.remove('active'));
+                    // Add active class to clicked button
+                    this.classList.add('active');
+                    
+                    currentFilter = this.getAttribute('data-filter');
+                    filterWishes(currentFilter);
+                });
+            });
+            
+            // Load more wishes
+            document.getElementById('loadMoreWishes').addEventListener('click', function() {
+                loadMoreWishes();
+            });
+            
+            // Update stats periodically
+            updateStats();
+            setInterval(updateStats, 30000); // Update every 30 seconds
+        });
+        
+        function displayWishes(wishes) {
+            const wishesGrid = document.getElementById('wishesGrid');
+            wishesGrid.innerHTML = '';
+            
+            wishes.forEach(wish => {
+                const wishCard = createWishCard(wish);
+                wishesGrid.appendChild(wishCard);
+            });
+        }
+        
+        function createWishCard(wish) {
+            const card = document.createElement('div');
+            card.className = 'wish-card';
+            card.setAttribute('data-category', wish.category);
+            
+            const urduMessage = wish.urduMessage ? 
+                `<p class="wish-message urdu-text">${wish.urduMessage}</p>` : '';
+            
+            card.innerHTML = `
+                <div class="wish-header">
+                    <div class="wish-author">
+                        <i class="fas fa-user-circle me-2"></i>
+                        ${wish.name}
+                    </div>
+                    <span class="wish-category">${wish.category}</span>
+                </div>
+                <p class="wish-message">"${wish.message}"</p>
+                ${urduMessage}
+                <div class="wish-footer">
+                    <div class="wish-location">
+                        <i class="fas fa-map-marker-alt me-1"></i>
+                        ${wish.city}
+                    </div>
+                    <div class="wish-time">
+                        <i class="fas fa-clock me-1"></i>
+                        ${wish.time}
+                    </div>
+                </div>
+                <div class="wish-actions">
+                    <button onclick="likeWish(${wish.id})" title="Like this wish">
+                        <i class="fas fa-heart"></i>
+                    </button>
+                    <button onclick="shareWish(${wish.id})" title="Share this wish">
+                        <i class="fas fa-share"></i>
+                    </button>
+                </div>
+            `;
+            
+            return card;
+        }
+        
+        function addNewWish(formData) {
+            const newWish = {
+                id: currentWishes.length + 1,
+                name: formData.name,
+                city: formData.city,
+                category: formData.category,
+                message: formData.message,
+                language: formData.language,
+                time: "Just now"
+            };
+            
+            currentWishes.unshift(newWish);
+            
+            if (currentFilter === 'all' || currentFilter === formData.category) {
+                filteredWishes.unshift(newWish);
+                const wishCard = createWishCard(newWish);
+                wishCard.classList.add('new-wish');
+                
+                const wishesGrid = document.getElementById('wishesGrid');
+                wishesGrid.insertBefore(wishCard, wishesGrid.firstChild);
+            }
+            
+            updateStats();
+        }
+        
+        function filterWishes(filter) {
+            if (filter === 'all') {
+                filteredWishes = [...currentWishes];
+            } else {
+                filteredWishes = currentWishes.filter(wish => wish.category === filter);
+            }
+            
+            displayWishes(filteredWishes);
+        }
+        
+        function loadMoreWishes() {
+            // Simulate loading more wishes
+            const additionalWishes = [
+                {
+                    id: currentWishes.length + 1,
+                    name: "Amna Tariq",
+                    city: "Faisalabad",
+                    category: "hope",
+                    message: "May Pakistan continue to grow and prosper in all fields of life.",
+                    language: "english",
+                    time: "8 hours ago"
+                },
+                {
+                    id: currentWishes.length + 2,
+                    name: "Bilal Ahmed",
+                    city: "Sialkot",
+                    category: "patriotic",
+                    message: "Proud to be Pakistani! Our diversity is our strength.",
+                    urduMessage: "پاکستانی ہونے پر فخر ہے! ہماری تنوع ہماری طاقت ہے۔",
+                    language: "both",
+                    time: "9 hours ago"
+                }
+            ];
+            
+            currentWishes.push(...additionalWishes);
+            
+            if (currentFilter === 'all') {
+                filteredWishes.push(...additionalWishes);
+            } else {
+                const filtered = additionalWishes.filter(wish => wish.category === currentFilter);
+                filteredWishes.push(...filtered);
+            }
+            
+            displayWishes(filteredWishes);
+            updateStats();
+        }
+        
+        function updateStats() {
+            const totalWishes = document.getElementById('totalWishes');
+            const totalCities = document.getElementById('totalCities');
+            
+            if (totalWishes) {
+                totalWishes.textContent = currentWishes.length.toLocaleString();
+            }
+            
+            if (totalCities) {
+                const uniqueCities = [...new Set(currentWishes.map(wish => wish.city))];
+                totalCities.textContent = uniqueCities.length;
+            }
+        }
+        
+        function likeWish(wishId) {
+            // Simulate liking a wish
+            console.log(`Liked wish ${wishId}`);
+            if (window.PakistanWebsite && window.PakistanWebsite.showNotification) {
+                window.PakistanWebsite.showNotification('Thank you for liking this wish!', 'info');
+            }
+        }
+        
+        function shareWish(wishId) {
+            // Simulate sharing a wish
+            const wish = currentWishes.find(w => w.id === wishId);
+            if (wish && navigator.share) {
+                navigator.share({
+                    title: 'Pakistan Independence Day Wish',
+                    text: wish.message,
+                    url: window.location.href
+                });
+            } else {
+                // Fallback for browsers that don't support Web Share API
+                if (window.PakistanWebsite && window.PakistanWebsite.showNotification) {
+                    window.PakistanWebsite.showNotification('Wish copied to clipboard!', 'info');
+                }
+            }
+        }
+    </script>
+</body>
+</html>
+

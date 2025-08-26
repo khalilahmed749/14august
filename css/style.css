@@ -1,0 +1,532 @@
+/* Pakistan Independence Day Website Styles */
+
+/* Import Fonts */
+@import url('https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap');
+
+/* Font Face for Urdu */
+@font-face {
+    font-family: 'Noto Nastaliq Urdu';
+    src: url('../assets/fonts/NotoNastaliqUrdu-Regular.ttf') format('truetype');
+    font-weight: normal;
+    font-style: normal;
+}
+
+/* CSS Variables for Theme Colors */
+:root {
+    --pakistan-green: #006600;
+    --pakistan-white: #FFFFFF;
+    --pakistan-gold: #FFD700;
+    --dark-green: #004400;
+    --light-green: #008800;
+    --text-dark: #333333;
+    --text-light: #666666;
+    --shadow-light: rgba(0, 0, 0, 0.1);
+    --shadow-medium: rgba(0, 0, 0, 0.2);
+    --shadow-dark: rgba(0, 0, 0, 0.3);
+}
+
+/* Dark Theme Variables */
+[data-theme="dark"] {
+    --pakistan-green: #008800;
+    --pakistan-white: #1a1a1a;
+    --pakistan-gold: #FFD700;
+    --dark-green: #006600;
+    --light-green: #00aa00;
+    --text-dark: #ffffff;
+    --text-light: #cccccc;
+    --shadow-light: rgba(255, 255, 255, 0.1);
+    --shadow-medium: rgba(255, 255, 255, 0.2);
+    --shadow-dark: rgba(255, 255, 255, 0.3);
+}
+
+/* Global Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Roboto', sans-serif;
+    line-height: 1.6;
+    color: var(--text-dark);
+    background-color: var(--pakistan-white);
+    transition: all 0.3s ease;
+}
+
+/* Urdu Text Styling */
+.urdu-text {
+    font-family: 'Noto Nastaliq Urdu', serif;
+    font-size: 1.5rem;
+    font-weight: 400;
+    direction: rtl;
+    text-align: center;
+}
+
+/* Navigation Styles */
+#mainNavbar {
+    background: linear-gradient(135deg, var(--pakistan-green), var(--dark-green));
+    backdrop-filter: blur(10px);
+    box-shadow: 0 2px 20px var(--shadow-medium);
+    transition: all 0.3s ease;
+}
+
+#mainNavbar.scrolled {
+    background: rgba(0, 102, 0, 0.95);
+}
+
+.navbar-brand {
+    font-size: 1.5rem;
+    font-weight: 700;
+}
+
+.nav-link {
+    font-weight: 500;
+    transition: all 0.3s ease;
+    position: relative;
+}
+
+.nav-link:hover {
+    color: var(--pakistan-gold) !important;
+    transform: translateY(-2px);
+}
+
+.nav-link.active {
+    color: var(--pakistan-gold) !important;
+}
+
+.nav-link::after {
+    content: '';
+    position: absolute;
+    width: 0;
+    height: 2px;
+    bottom: 0;
+    left: 50%;
+    background-color: var(--pakistan-gold);
+    transition: all 0.3s ease;
+    transform: translateX(-50%);
+}
+
+.nav-link:hover::after,
+.nav-link.active::after {
+    width: 80%;
+}
+
+/* Hero Section */
+.hero-section {
+    min-height: 100vh;
+    background: linear-gradient(135deg, var(--pakistan-green), var(--dark-green));
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    overflow: hidden;
+}
+
+/* Flag Animation Background */
+.flag-animation {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(
+        45deg,
+        var(--pakistan-green) 0%,
+        var(--pakistan-green) 25%,
+        var(--pakistan-white) 25%,
+        var(--pakistan-white) 75%,
+        var(--pakistan-green) 75%,
+        var(--pakistan-green) 100%
+    );
+    background-size: 60px 60px;
+    animation: flagWave 4s ease-in-out infinite;
+    opacity: 0.1;
+}
+
+@keyframes flagWave {
+    0%, 100% {
+        transform: translateX(0) translateY(0);
+    }
+    25% {
+        transform: translateX(10px) translateY(-5px);
+    }
+    50% {
+        transform: translateX(0) translateY(-10px);
+    }
+    75% {
+        transform: translateX(-10px) translateY(-5px);
+    }
+}
+
+/* Hero Content */
+.hero-content {
+    position: relative;
+    z-index: 2;
+    text-align: center;
+    animation: fadeInUp 1s ease-out;
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-title {
+    font-size: 3.5rem;
+    font-weight: 700;
+    text-shadow: 2px 2px 4px var(--shadow-dark);
+    animation: glow 2s ease-in-out infinite alternate;
+}
+
+@keyframes glow {
+    from {
+        text-shadow: 2px 2px 4px var(--shadow-dark);
+    }
+    to {
+        text-shadow: 2px 2px 20px var(--pakistan-gold), 2px 2px 4px var(--shadow-dark);
+    }
+}
+
+.year-counter {
+    animation: pulse 2s ease-in-out infinite;
+}
+
+@keyframes pulse {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.05);
+    }
+}
+
+/* Countdown Timer */
+.countdown-timer {
+    margin: 2rem 0;
+}
+
+.countdown-box {
+    background: rgba(255, 255, 255, 0.1);
+    border: 2px solid var(--pakistan-gold);
+    border-radius: 10px;
+    padding: 1rem;
+    margin: 0.5rem;
+    backdrop-filter: blur(10px);
+    transition: all 0.3s ease;
+}
+
+.countdown-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px var(--shadow-medium);
+}
+
+.countdown-box span {
+    display: block;
+    font-size: 2rem;
+    font-weight: 700;
+    color: var(--pakistan-gold);
+}
+
+.countdown-box small {
+    color: var(--pakistan-white);
+    font-size: 0.8rem;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+/* Anthem Controls */
+.anthem-controls button {
+    transition: all 0.3s ease;
+    border-radius: 50px;
+    padding: 12px 30px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.anthem-controls button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 10px 25px var(--shadow-medium);
+}
+
+/* Scroll Indicator */
+.scroll-indicator {
+    position: absolute;
+    bottom: 30px;
+    left: 50%;
+    transform: translateX(-50%);
+    animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+    0%, 20%, 50%, 80%, 100% {
+        transform: translateX(-50%) translateY(0);
+    }
+    40% {
+        transform: translateX(-50%) translateY(-10px);
+    }
+    60% {
+        transform: translateX(-50%) translateY(-5px);
+    }
+}
+
+/* Quick Facts Section */
+.fact-card {
+    padding: 2rem;
+    border-radius: 15px;
+    background: var(--pakistan-white);
+    box-shadow: 0 5px 15px var(--shadow-light);
+    transition: all 0.3s ease;
+    height: 100%;
+}
+
+.fact-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px var(--shadow-medium);
+}
+
+.fact-card i {
+    transition: all 0.3s ease;
+}
+
+.fact-card:hover i {
+    transform: scale(1.1);
+    color: var(--pakistan-green) !important;
+}
+
+/* Feature Cards */
+.feature-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    box-shadow: 0 5px 15px var(--shadow-light);
+    transition: all 0.3s ease;
+    background: var(--pakistan-white);
+}
+
+.feature-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px var(--shadow-medium);
+}
+
+.feature-card img {
+    height: 200px;
+    object-fit: cover;
+    transition: all 0.3s ease;
+}
+
+.feature-card:hover img {
+    transform: scale(1.05);
+}
+
+.feature-card .card-body {
+    padding: 1.5rem;
+}
+
+.feature-card .btn {
+    border-radius: 25px;
+    padding: 8px 25px;
+    font-weight: 600;
+    transition: all 0.3s ease;
+}
+
+.feature-card .btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px var(--shadow-medium);
+}
+
+/* Footer Styles */
+footer {
+    background: linear-gradient(135deg, #1a1a1a, #2d2d2d) !important;
+}
+
+.social-links a {
+    transition: all 0.3s ease;
+    display: inline-block;
+}
+
+.social-links a:hover {
+    transform: translateY(-5px) scale(1.1);
+    filter: brightness(1.2);
+}
+
+/* Theme Toggle */
+#themeToggle {
+    border-radius: 50%;
+    width: 40px;
+    height: 40px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    transition: all 0.3s ease;
+}
+
+#themeToggle:hover {
+    transform: rotate(180deg);
+}
+
+/* Dark Theme Styles */
+[data-theme="dark"] {
+    background-color: #1a1a1a;
+    color: #ffffff;
+}
+
+[data-theme="dark"] .hero-section {
+    background: linear-gradient(135deg, #004400, #002200);
+}
+
+[data-theme="dark"] .hero-section::after {
+    content: '';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: radial-gradient(circle at 50% 50%, var(--pakistan-gold) 0%, transparent 70%);
+    opacity: 0.1;
+    pointer-events: none;
+}
+
+[data-theme="dark"] .fact-card,
+[data-theme="dark"] .feature-card {
+    background: #2d2d2d;
+    color: #ffffff;
+}
+
+[data-theme="dark"] .bg-light {
+    background-color: #2d2d2d !important;
+}
+
+/* Responsive Design */
+@media (max-width: 768px) {
+    .hero-title {
+        font-size: 2.5rem;
+    }
+    
+    .urdu-text {
+        font-size: 1.2rem;
+    }
+    
+    .countdown-box {
+        margin: 0.25rem;
+        padding: 0.75rem;
+    }
+    
+    .countdown-box span {
+        font-size: 1.5rem;
+    }
+    
+    .anthem-controls button {
+        padding: 10px 20px;
+        font-size: 0.9rem;
+    }
+}
+
+@media (max-width: 576px) {
+    .hero-title {
+        font-size: 2rem;
+    }
+    
+    .countdown-box {
+        padding: 0.5rem;
+    }
+    
+    .countdown-box span {
+        font-size: 1.2rem;
+    }
+    
+    .anthem-controls {
+        flex-direction: column;
+        gap: 1rem;
+    }
+}
+
+/* Animation Classes */
+.animate-on-scroll {
+    opacity: 0;
+    transform: translateY(50px);
+    transition: all 0.6s ease;
+}
+
+.animate-on-scroll.animated {
+    opacity: 1;
+    transform: translateY(0);
+}
+
+/* Fireworks Animation */
+.firework {
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+.firework::before {
+    content: '';
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 4px;
+    height: 4px;
+    border-radius: 50%;
+    background: var(--pakistan-gold);
+    animation: fireworkExplosion 1s ease-out forwards;
+}
+
+@keyframes fireworkExplosion {
+    0% {
+        transform: translate(-50%, -50%) scale(0);
+        opacity: 1;
+    }
+    100% {
+        transform: translate(-50%, -50%) scale(20);
+        opacity: 0;
+    }
+}
+
+/* Loading Animation */
+.loading {
+    display: inline-block;
+    width: 20px;
+    height: 20px;
+    border: 3px solid rgba(255, 255, 255, 0.3);
+    border-radius: 50%;
+    border-top-color: var(--pakistan-gold);
+    animation: spin 1s ease-in-out infinite;
+}
+
+@keyframes spin {
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* Smooth Scrolling */
+html {
+    scroll-behavior: smooth;
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+    width: 8px;
+}
+
+::-webkit-scrollbar-track {
+    background: var(--pakistan-white);
+}
+
+::-webkit-scrollbar-thumb {
+    background: var(--pakistan-green);
+    border-radius: 4px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+    background: var(--dark-green);
+}
+

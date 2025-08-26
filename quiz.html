@@ -1,0 +1,932 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakistan Quiz - Independence Day | Pakistan Zindabad</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Test your knowledge about Pakistan with our interactive Independence Day quiz. Learn fun facts about Pakistani history, culture, and national symbols.">
+    <meta name="keywords" content="Pakistan quiz, Independence Day quiz, Pakistan knowledge test, Pakistan facts, educational quiz">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i class="fas fa-flag me-2 text-warning"></i>
+                <span class="fw-bold">Pakistan Zindabad</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">
+                            <i class="fas fa-home me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="history.html">
+                            <i class="fas fa-clock me-1"></i>History
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="leaders.html">
+                            <i class="fas fa-users me-1"></i>Leaders
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="symbols.html">
+                            <i class="fas fa-star me-1"></i>Symbols
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">
+                            <i class="fas fa-images me-1"></i>Gallery
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="wishes.html">
+                            <i class="fas fa-heart me-1"></i>Wishes
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link active" href="quiz.html">
+                            <i class="fas fa-question-circle me-1"></i>Quiz
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-envelope me-1"></i>Contact
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-outline-warning btn-sm ms-2" id="themeToggle">
+                            <i class="fas fa-moon" id="themeIcon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Page Header -->
+    <section class="page-header bg-success text-white py-5 mt-5">
+        <div class="container">
+            <div class="row align-items-center">
+                <div class="col-lg-8">
+                    <h1 class="display-4 fw-bold mb-3">Pakistan Knowledge Quiz</h1>
+                    <p class="lead mb-0">Test your knowledge about Pakistan's history, culture, and achievements</p>
+                    <p class="urdu-text text-warning mt-2">پاکستان کے بارے میں کوئز</p>
+                </div>
+                <div class="col-lg-4 text-center">
+                    <i class="fas fa-question-circle fa-5x text-warning"></i>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Introduction -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <div class="quiz-intro">
+                        <h2 class="mb-4">Welcome to the Pakistan Independence Day Quiz!</h2>
+                        <p class="lead mb-4">Challenge yourself with questions about Pakistan's rich history, national symbols, famous leaders, and cultural heritage.</p>
+                        
+                        <div class="quiz-features row">
+                            <div class="col-md-4 mb-3">
+                                <div class="feature-card">
+                                    <i class="fas fa-clock fa-2x text-success mb-2"></i>
+                                    <h5>15 Questions</h5>
+                                    <p class="text-muted">Comprehensive quiz covering all aspects</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="feature-card">
+                                    <i class="fas fa-trophy fa-2x text-warning mb-2"></i>
+                                    <h5>Score & Rank</h5>
+                                    <p class="text-muted">Get your patriotism level rating</p>
+                                </div>
+                            </div>
+                            <div class="col-md-4 mb-3">
+                                <div class="feature-card">
+                                    <i class="fas fa-lightbulb fa-2x text-info mb-2"></i>
+                                    <h5>Learn Facts</h5>
+                                    <p class="text-muted">Discover interesting facts about Pakistan</p>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <button class="btn btn-success btn-lg mt-4" id="startQuizBtn">
+                            <i class="fas fa-play me-2"></i>Start Quiz
+                        </button>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Container -->
+    <section class="py-5" id="quizSection" style="display: none;">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8">
+                    <!-- Quiz Progress -->
+                    <div class="quiz-progress mb-4">
+                        <div class="d-flex justify-content-between align-items-center mb-2">
+                            <span class="text-muted">Question <span id="currentQuestion">1</span> of <span id="totalQuestions">15</span></span>
+                            <span class="text-muted">Score: <span id="currentScore">0</span></span>
+                        </div>
+                        <div class="progress">
+                            <div class="progress-bar bg-success" id="progressBar" style="width: 0%"></div>
+                        </div>
+                    </div>
+                    
+                    <!-- Quiz Card -->
+                    <div class="quiz-card">
+                        <div class="quiz-question-container">
+                            <h3 class="quiz-question" id="questionText"></h3>
+                            <p class="quiz-question-urdu urdu-text" id="questionUrdu"></p>
+                        </div>
+                        
+                        <div class="quiz-options" id="quizOptions">
+                            <!-- Options will be populated here -->
+                        </div>
+                        
+                        <div class="quiz-actions mt-4">
+                            <button class="btn btn-outline-secondary" id="prevBtn" disabled>
+                                <i class="fas fa-arrow-left me-2"></i>Previous
+                            </button>
+                            <button class="btn btn-success" id="nextBtn" disabled>
+                                Next<i class="fas fa-arrow-right ms-2"></i>
+                            </button>
+                            <button class="btn btn-warning" id="submitBtn" style="display: none;">
+                                <i class="fas fa-check me-2"></i>Submit Quiz
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Quiz Results -->
+    <section class="py-5" id="resultsSection" style="display: none;">
+        <div class="container">
+            <div class="row justify-content-center">
+                <div class="col-lg-8 text-center">
+                    <div class="results-card">
+                        <div class="results-header">
+                            <i class="fas fa-trophy fa-4x text-warning mb-3"></i>
+                            <h2 class="mb-3">Quiz Completed!</h2>
+                            <p class="urdu-text text-success">کوئز مکمل!</p>
+                        </div>
+                        
+                        <div class="results-score">
+                            <div class="score-circle">
+                                <span class="score-number" id="finalScore">0</span>
+                                <span class="score-total">/ 15</span>
+                            </div>
+                            <h3 class="mt-3" id="scoreRating"></h3>
+                            <p class="lead" id="scoreMessage"></p>
+                        </div>
+                        
+                        <div class="results-breakdown">
+                            <div class="row">
+                                <div class="col-md-4">
+                                    <div class="stat-card">
+                                        <i class="fas fa-check-circle fa-2x text-success mb-2"></i>
+                                        <h4 id="correctAnswers">0</h4>
+                                        <p>Correct</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="stat-card">
+                                        <i class="fas fa-times-circle fa-2x text-danger mb-2"></i>
+                                        <h4 id="wrongAnswers">0</h4>
+                                        <p>Wrong</p>
+                                    </div>
+                                </div>
+                                <div class="col-md-4">
+                                    <div class="stat-card">
+                                        <i class="fas fa-percentage fa-2x text-info mb-2"></i>
+                                        <h4 id="percentage">0%</h4>
+                                        <p>Accuracy</p>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        
+                        <div class="results-actions mt-4">
+                            <button class="btn btn-success me-3" id="retakeQuizBtn">
+                                <i class="fas fa-redo me-2"></i>Retake Quiz
+                            </button>
+                            <button class="btn btn-outline-success" id="shareResultsBtn">
+                                <i class="fas fa-share me-2"></i>Share Results
+                            </button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Fun Facts Section -->
+    <section class="py-5 bg-success text-white">
+        <div class="container">
+            <div class="row">
+                <div class="col-12 text-center mb-5">
+                    <h2 class="display-5 fw-bold">
+                        <i class="fas fa-lightbulb me-3"></i>Fun Facts About Pakistan
+                    </h2>
+                    <p class="lead">Did you know these interesting facts?</p>
+                    <p class="urdu-text">دلچسپ حقائق</p>
+                </div>
+            </div>
+            
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="fact-card">
+                        <i class="fas fa-mountain fa-3x text-warning mb-3"></i>
+                        <h4>K2 Peak</h4>
+                        <p>Pakistan is home to K2, the world's second-highest mountain peak at 8,611 meters.</p>
+                        <p class="urdu-text small">کے ٹو دنیا کا دوسرا بلند ترین پہاڑ ہے</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="fact-card">
+                        <i class="fas fa-users fa-3x text-warning mb-3"></i>
+                        <h4>Population</h4>
+                        <p>Pakistan is the 5th most populous country in the world with over 230 million people.</p>
+                        <p class="urdu-text small">پاکستان دنیا کا پانچواں بڑا ملک ہے</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="fact-card">
+                        <i class="fas fa-language fa-3x text-warning mb-3"></i>
+                        <h4>Languages</h4>
+                        <p>Over 70 languages are spoken in Pakistan, with Urdu as the national language.</p>
+                        <p class="urdu-text small">پاکستان میں 70 سے زیادہ زبانیں بولی جاتی ہیں</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="fact-card">
+                        <i class="fas fa-atom fa-3x text-warning mb-3"></i>
+                        <h4>Nuclear Power</h4>
+                        <p>Pakistan became a nuclear power on May 28, 1998, known as Youm-e-Takbeer.</p>
+                        <p class="urdu-text small">یوم تکبیر - 28 مئی 1998</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="fact-card">
+                        <i class="fas fa-tshirt fa-3x text-warning mb-3"></i>
+                        <h4>Textile Industry</h4>
+                        <p>Pakistan is the 4th largest cotton producer and 8th largest exporter of textile products.</p>
+                        <p class="urdu-text small">کپاس کی پیداوار میں چوتھا نمبر</p>
+                    </div>
+                </div>
+                
+                <div class="col-lg-4 mb-4">
+                    <div class="fact-card">
+                        <i class="fas fa-graduation-cap fa-3x text-warning mb-3"></i>
+                        <h4>Education</h4>
+                        <p>Pakistan has the world's second-largest out-of-school population, but is rapidly improving education access.</p>
+                        <p class="urdu-text small">تعلیم کی بہتری میں تیزی سے ترقی</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-warning">Pakistan Zindabad</h5>
+                    <p class="urdu-text mb-2">ایمان، اتحاد، قربانی</p>
+                    <p class="text-white-50">Faith, Unity, Discipline</p>
+                    <p class="text-white-50">Celebrating 78 years of independence and freedom.</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-warning">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="history.html" class="text-white-50 text-decoration-none">History</a></li>
+                        <li><a href="leaders.html" class="text-white-50 text-decoration-none">Leaders</a></li>
+                        <li><a href="symbols.html" class="text-white-50 text-decoration-none">Symbols</a></li>
+                        <li><a href="gallery.html" class="text-white-50 text-decoration-none">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-warning">Connect With Us</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-warning me-3"><i class="fab fa-facebook fa-2x"></i></a>
+                        <a href="#" class="text-warning me-3"><i class="fab fa-twitter fa-2x"></i></a>
+                        <a href="#" class="text-warning me-3"><i class="fab fa-instagram fa-2x"></i></a>
+                        <a href="#" class="text-warning"><i class="fab fa-youtube fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 text-white-50">&copy; 2025 Pakistan Independence Day Website. All rights reserved.</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0 text-white-50">Made with <i class="fas fa-heart text-danger"></i> for Pakistan</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+    
+    <!-- Quiz specific styles and scripts -->
+    <style>
+        .page-header {
+            background: linear-gradient(135deg, var(--pakistan-green), var(--dark-green));
+        }
+        
+        .quiz-intro {
+            background: var(--pakistan-white);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px var(--shadow-light);
+        }
+        
+        .feature-card {
+            padding: 1.5rem;
+            border-radius: 15px;
+            background: rgba(0, 102, 0, 0.05);
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        
+        .feature-card:hover {
+            transform: translateY(-5px);
+            background: rgba(0, 102, 0, 0.1);
+        }
+        
+        .quiz-progress .progress {
+            height: 10px;
+            border-radius: 10px;
+            background-color: #e9ecef;
+        }
+        
+        .quiz-progress .progress-bar {
+            border-radius: 10px;
+            transition: width 0.3s ease;
+        }
+        
+        .quiz-card {
+            background: var(--pakistan-white);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 10px 30px var(--shadow-light);
+            border: 1px solid rgba(0, 102, 0, 0.1);
+        }
+        
+        .quiz-question {
+            color: var(--pakistan-green);
+            font-weight: 600;
+            margin-bottom: 1rem;
+            line-height: 1.4;
+        }
+        
+        .quiz-question-urdu {
+            color: var(--gold);
+            font-size: 1.1rem;
+            margin-bottom: 2rem;
+            text-align: right;
+        }
+        
+        .quiz-option {
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            border-radius: 15px;
+            padding: 1rem 1.5rem;
+            margin-bottom: 1rem;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            display: flex;
+            align-items: center;
+        }
+        
+        .quiz-option:hover {
+            border-color: var(--pakistan-green);
+            background: rgba(0, 102, 0, 0.05);
+            transform: translateX(10px);
+        }
+        
+        .quiz-option.selected {
+            border-color: var(--pakistan-green);
+            background: rgba(0, 102, 0, 0.1);
+            color: var(--pakistan-green);
+            font-weight: 600;
+        }
+        
+        .quiz-option.correct {
+            border-color: #28a745;
+            background: rgba(40, 167, 69, 0.1);
+            color: #28a745;
+        }
+        
+        .quiz-option.wrong {
+            border-color: #dc3545;
+            background: rgba(220, 53, 69, 0.1);
+            color: #dc3545;
+        }
+        
+        .option-letter {
+            background: var(--pakistan-green);
+            color: white;
+            width: 30px;
+            height: 30px;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-weight: bold;
+            margin-right: 1rem;
+            flex-shrink: 0;
+        }
+        
+        .quiz-option.selected .option-letter {
+            background: var(--gold);
+        }
+        
+        .quiz-option.correct .option-letter {
+            background: #28a745;
+        }
+        
+        .quiz-option.wrong .option-letter {
+            background: #dc3545;
+        }
+        
+        .results-card {
+            background: var(--pakistan-white);
+            padding: 3rem;
+            border-radius: 20px;
+            box-shadow: 0 15px 35px var(--shadow-medium);
+            border: 1px solid rgba(0, 102, 0, 0.1);
+        }
+        
+        .score-circle {
+            width: 150px;
+            height: 150px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, var(--pakistan-green), var(--gold));
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            justify-content: center;
+            margin: 0 auto 2rem;
+            color: white;
+            box-shadow: 0 10px 30px var(--shadow-medium);
+        }
+        
+        .score-number {
+            font-size: 3rem;
+            font-weight: bold;
+            line-height: 1;
+        }
+        
+        .score-total {
+            font-size: 1.2rem;
+            opacity: 0.8;
+        }
+        
+        .stat-card {
+            background: rgba(0, 102, 0, 0.05);
+            padding: 1.5rem;
+            border-radius: 15px;
+            transition: all 0.3s ease;
+            height: 100%;
+        }
+        
+        .stat-card:hover {
+            transform: translateY(-5px);
+            background: rgba(0, 102, 0, 0.1);
+        }
+        
+        .fact-card {
+            background: rgba(255, 255, 255, 0.1);
+            padding: 2rem;
+            border-radius: 15px;
+            backdrop-filter: blur(10px);
+            border: 1px solid rgba(255, 255, 255, 0.2);
+            transition: all 0.3s ease;
+            height: 100%;
+            text-align: center;
+        }
+        
+        .fact-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.2);
+        }
+        
+        .quiz-actions {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+        
+        .quiz-actions .btn {
+            border-radius: 25px;
+            padding: 10px 25px;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+        
+        .quiz-actions .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 15px var(--shadow-medium);
+        }
+        
+        @media (max-width: 768px) {
+            .quiz-intro,
+            .quiz-card,
+            .results-card {
+                padding: 2rem;
+            }
+            
+            .quiz-actions {
+                flex-direction: column;
+                gap: 1rem;
+            }
+            
+            .quiz-actions .btn {
+                width: 100%;
+            }
+            
+            .score-circle {
+                width: 120px;
+                height: 120px;
+            }
+            
+            .score-number {
+                font-size: 2.5rem;
+            }
+            
+            .fact-card {
+                padding: 1.5rem;
+            }
+        }
+        
+        /* Animation for quiz transitions */
+        .quiz-card {
+            animation: slideInUp 0.5s ease-out;
+        }
+        
+        @keyframes slideInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+    
+    <script>
+        // Quiz questions data
+        const quizQuestions = [
+            {
+                question: "When did Pakistan gain independence?",
+                urdu: "پاکستان کو کب آزادی ملی؟",
+                options: ["14 August 1947", "15 August 1947", "23 March 1947", "11 September 1948"],
+                correct: 0,
+                explanation: "Pakistan gained independence on 14 August 1947 from British rule."
+            },
+            {
+                question: "Who is known as the founder of Pakistan?",
+                urdu: "پاکستان کا بانی کون ہے؟",
+                options: ["Allama Iqbal", "Muhammad Ali Jinnah", "Liaquat Ali Khan", "Sir Syed Ahmed Khan"],
+                correct: 1,
+                explanation: "Muhammad Ali Jinnah, known as Quaid-e-Azam, is the founder of Pakistan."
+            },
+            {
+                question: "What is the national flower of Pakistan?",
+                urdu: "پاکستان کا قومی پھول کیا ہے؟",
+                options: ["Rose", "Jasmine", "Lotus", "Sunflower"],
+                correct: 1,
+                explanation: "Jasmine (Chameli) is the national flower of Pakistan."
+            },
+            {
+                question: "Which is the national animal of Pakistan?",
+                urdu: "پاکستان کا قومی جانور کون سا ہے؟",
+                options: ["Tiger", "Lion", "Markhor", "Leopard"],
+                correct: 2,
+                explanation: "Markhor, a wild goat species, is the national animal of Pakistan."
+            },
+            {
+                question: "What does the green color in Pakistan's flag represent?",
+                urdu: "پاکستانی پرچم میں سبز رنگ کیا ظاہر کرتا ہے؟",
+                options: ["Nature", "Muslim majority", "Agriculture", "Peace"],
+                correct: 1,
+                explanation: "The green color represents the Muslim majority population of Pakistan."
+            },
+            {
+                question: "Who wrote Pakistan's national anthem?",
+                urdu: "پاکستان کا قومی ترانہ کس نے لکھا؟",
+                options: ["Allama Iqbal", "Faiz Ahmed Faiz", "Hafeez Jalandhari", "Josh Malihabadi"],
+                correct: 2,
+                explanation: "Hafeez Jalandhari wrote the lyrics of Pakistan's national anthem."
+            },
+            {
+                question: "What is the capital city of Pakistan?",
+                urdu: "پاکستان کا دارالحکومت کیا ہے؟",
+                options: ["Karachi", "Lahore", "Islamabad", "Rawalpindi"],
+                correct: 2,
+                explanation: "Islamabad is the capital city of Pakistan, established in 1960."
+            },
+            {
+                question: "Which poet is known as the 'Poet of the East'?",
+                urdu: "کون سا شاعر 'شاعر مشرق' کے نام سے مشہور ہے؟",
+                options: ["Ghalib", "Allama Iqbal", "Faiz Ahmed Faiz", "Ahmad Faraz"],
+                correct: 1,
+                explanation: "Allama Muhammad Iqbal is known as the 'Poet of the East' (Shair-e-Mashriq)."
+            },
+            {
+                question: "What is Pakistan's national motto?",
+                urdu: "پاکستان کا قومی نعرہ کیا ہے؟",
+                options: ["Unity, Work, Progress", "Faith, Unity, Discipline", "Peace, Progress, Prosperity", "Justice, Liberty, Equality"],
+                correct: 1,
+                explanation: "Pakistan's national motto is 'Faith, Unity, Discipline' (Iman, Ittehad, Nazm)."
+            },
+            {
+                question: "Which mountain range is located in northern Pakistan?",
+                urdu: "شمالی پاکستان میں کون سا پہاڑی سلسلہ واقع ہے؟",
+                options: ["Himalayas", "Karakoram", "Hindu Kush", "All of the above"],
+                correct: 3,
+                explanation: "Northern Pakistan has all three major mountain ranges: Himalayas, Karakoram, and Hindu Kush."
+            },
+            {
+                question: "When did Pakistan conduct its nuclear tests?",
+                urdu: "پاکستان نے اپنے جوہری تجربات کب کیے؟",
+                options: ["28 May 1998", "30 May 1998", "14 August 1998", "23 March 1998"],
+                correct: 0,
+                explanation: "Pakistan conducted nuclear tests on 28 May 1998, known as Youm-e-Takbeer."
+            },
+            {
+                question: "What is the largest province of Pakistan by area?",
+                urdu: "رقبے کے لحاظ سے پاکستان کا سب سے بڑا صوبہ کون سا ہے؟",
+                options: ["Punjab", "Sindh", "Balochistan", "Khyber Pakhtunkhwa"],
+                correct: 2,
+                explanation: "Balochistan is the largest province of Pakistan by area."
+            },
+            {
+                question: "Who was Pakistan's first Prime Minister?",
+                urdu: "پاکستان کا پہلا وزیر اعظم کون تھا؟",
+                options: ["Muhammad Ali Jinnah", "Liaquat Ali Khan", "Khwaja Nazimuddin", "Ghulam Muhammad"],
+                correct: 1,
+                explanation: "Liaquat Ali Khan was Pakistan's first Prime Minister."
+            },
+            {
+                question: "Which river is considered the lifeline of Pakistan?",
+                urdu: "کون سا دریا پاکستان کی شہ رگ سمجھا جاتا ہے؟",
+                options: ["Chenab", "Ravi", "Indus", "Jhelum"],
+                correct: 2,
+                explanation: "The Indus River is considered the lifeline of Pakistan."
+            },
+            {
+                question: "What is the national sport of Pakistan?",
+                urdu: "پاکستان کا قومی کھیل کیا ہے؟",
+                options: ["Cricket", "Hockey", "Football", "Squash"],
+                correct: 1,
+                explanation: "Field Hockey is the national sport of Pakistan."
+            }
+        ];
+        
+        let currentQuestionIndex = 0;
+        let userAnswers = [];
+        let score = 0;
+        let quizStarted = false;
+        
+        document.addEventListener('DOMContentLoaded', function() {
+            // Start quiz button
+            document.getElementById('startQuizBtn').addEventListener('click', startQuiz);
+            
+            // Navigation buttons
+            document.getElementById('nextBtn').addEventListener('click', nextQuestion);
+            document.getElementById('prevBtn').addEventListener('click', prevQuestion);
+            document.getElementById('submitBtn').addEventListener('click', submitQuiz);
+            
+            // Retake quiz button
+            document.getElementById('retakeQuizBtn').addEventListener('click', retakeQuiz);
+            
+            // Share results button
+            document.getElementById('shareResultsBtn').addEventListener('click', shareResults);
+        });
+        
+        function startQuiz() {
+            quizStarted = true;
+            currentQuestionIndex = 0;
+            userAnswers = [];
+            score = 0;
+            
+            // Hide intro and show quiz
+            document.querySelector('.quiz-intro').parentElement.parentElement.style.display = 'none';
+            document.getElementById('quizSection').style.display = 'block';
+            
+            // Initialize quiz
+            document.getElementById('totalQuestions').textContent = quizQuestions.length;
+            loadQuestion();
+        }
+        
+        function loadQuestion() {
+            const question = quizQuestions[currentQuestionIndex];
+            
+            // Update progress
+            document.getElementById('currentQuestion').textContent = currentQuestionIndex + 1;
+            document.getElementById('currentScore').textContent = score;
+            
+            const progress = ((currentQuestionIndex + 1) / quizQuestions.length) * 100;
+            document.getElementById('progressBar').style.width = progress + '%';
+            
+            // Load question text
+            document.getElementById('questionText').textContent = question.question;
+            document.getElementById('questionUrdu').textContent = question.urdu;
+            
+            // Load options
+            const optionsContainer = document.getElementById('quizOptions');
+            optionsContainer.innerHTML = '';
+            
+            question.options.forEach((option, index) => {
+                const optionElement = document.createElement('div');
+                optionElement.className = 'quiz-option';
+                optionElement.onclick = () => selectOption(index);
+                
+                optionElement.innerHTML = `
+                    <div class="option-letter">${String.fromCharCode(65 + index)}</div>
+                    <div class="option-text">${option}</div>
+                `;
+                
+                optionsContainer.appendChild(optionElement);
+            });
+            
+            // Update navigation buttons
+            document.getElementById('prevBtn').disabled = currentQuestionIndex === 0;
+            document.getElementById('nextBtn').style.display = currentQuestionIndex === quizQuestions.length - 1 ? 'none' : 'inline-block';
+            document.getElementById('submitBtn').style.display = currentQuestionIndex === quizQuestions.length - 1 ? 'inline-block' : 'none';
+            
+            // Restore previous answer if exists
+            if (userAnswers[currentQuestionIndex] !== undefined) {
+                selectOption(userAnswers[currentQuestionIndex], false);
+            }
+        }
+        
+        function selectOption(optionIndex, updateAnswer = true) {
+            // Remove previous selection
+            document.querySelectorAll('.quiz-option').forEach(option => {
+                option.classList.remove('selected');
+            });
+            
+            // Add selection to clicked option
+            document.querySelectorAll('.quiz-option')[optionIndex].classList.add('selected');
+            
+            if (updateAnswer) {
+                userAnswers[currentQuestionIndex] = optionIndex;
+            }
+            
+            // Enable next button
+            document.getElementById('nextBtn').disabled = false;
+            document.getElementById('submitBtn').disabled = false;
+        }
+        
+        function nextQuestion() {
+            if (currentQuestionIndex < quizQuestions.length - 1) {
+                currentQuestionIndex++;
+                loadQuestion();
+            }
+        }
+        
+        function prevQuestion() {
+            if (currentQuestionIndex > 0) {
+                currentQuestionIndex--;
+                loadQuestion();
+            }
+        }
+        
+        function submitQuiz() {
+            // Calculate score
+            score = 0;
+            userAnswers.forEach((answer, index) => {
+                if (answer === quizQuestions[index].correct) {
+                    score++;
+                }
+            });
+            
+            // Show results
+            showResults();
+        }
+        
+        function showResults() {
+            // Hide quiz and show results
+            document.getElementById('quizSection').style.display = 'none';
+            document.getElementById('resultsSection').style.display = 'block';
+            
+            // Calculate statistics
+            const totalQuestions = quizQuestions.length;
+            const correctAnswers = score;
+            const wrongAnswers = totalQuestions - correctAnswers;
+            const percentage = Math.round((correctAnswers / totalQuestions) * 100);
+            
+            // Update results display
+            document.getElementById('finalScore').textContent = correctAnswers;
+            document.getElementById('correctAnswers').textContent = correctAnswers;
+            document.getElementById('wrongAnswers').textContent = wrongAnswers;
+            document.getElementById('percentage').textContent = percentage + '%';
+            
+            // Determine rating and message
+            let rating, message;
+            if (percentage >= 90) {
+                rating = "Pakistan Expert! 🇵🇰";
+                message = "Outstanding! You have excellent knowledge about Pakistan.";
+            } else if (percentage >= 80) {
+                rating = "True Patriot! 🏆";
+                message = "Great job! You know Pakistan very well.";
+            } else if (percentage >= 70) {
+                rating = "Good Pakistani! 👍";
+                message = "Well done! You have good knowledge about Pakistan.";
+            } else if (percentage >= 60) {
+                rating = "Learning Pakistani! 📚";
+                message = "Not bad! Keep learning more about Pakistan.";
+            } else {
+                rating = "Future Pakistani! 🌟";
+                message = "Keep exploring and learning about our beautiful country!";
+            }
+            
+            document.getElementById('scoreRating').textContent = rating;
+            document.getElementById('scoreMessage').textContent = message;
+        }
+        
+        function retakeQuiz() {
+            // Reset quiz state
+            currentQuestionIndex = 0;
+            userAnswers = [];
+            score = 0;
+            
+            // Hide results and show quiz
+            document.getElementById('resultsSection').style.display = 'none';
+            document.getElementById('quizSection').style.display = 'block';
+            
+            // Load first question
+            loadQuestion();
+        }
+        
+        function shareResults() {
+            const score = document.getElementById('finalScore').textContent;
+            const total = quizQuestions.length;
+            const percentage = document.getElementById('percentage').textContent;
+            
+            const shareText = `I scored ${score}/${total} (${percentage}) on the Pakistan Independence Day Quiz! 🇵🇰 Test your knowledge too!`;
+            
+            if (navigator.share) {
+                navigator.share({
+                    title: 'Pakistan Independence Day Quiz Results',
+                    text: shareText,
+                    url: window.location.href
+                });
+            } else {
+                // Fallback for browsers that don't support Web Share API
+                if (navigator.clipboard) {
+                    navigator.clipboard.writeText(shareText + ' ' + window.location.href);
+                    if (window.PakistanWebsite && window.PakistanWebsite.showNotification) {
+                        window.PakistanWebsite.showNotification('Results copied to clipboard!', 'success');
+                    }
+                }
+            }
+        }
+    </script>
+</body>
+</html>
+

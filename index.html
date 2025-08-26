@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Pakistan Independence Day - 14 August | Pakistan Zindabad</title>
+    
+    <!-- SEO Meta Tags -->
+    <meta name="description" content="Celebrate Pakistan's Independence Day on 14 August. Explore the history, national symbols, leaders, and join the nationwide celebrations. Pakistan Zindabad!">
+    <meta name="keywords" content="Pakistan Independence Day, 14 August, Pakistan Zindabad, Quaid-e-Azam, national symbols, Pakistan history, Jasmine, Markhor, Chukar">
+    <meta name="author" content="Pakistan Independence Day Website">
+    
+    <!-- Open Graph Meta Tags -->
+    <meta property="og:title" content="Pakistan Independence Day - 14 August | Pakistan Zindabad">
+    <meta property="og:description" content="Celebrate Pakistan's Independence Day on 14 August. Explore the history, national symbols, leaders, and join the nationwide celebrations.">
+    <meta property="og:type" content="website">
+    <meta property="og:url" content="">
+    <meta property="og:image" content="assets/images/pakistan-flag.jpg">
+    
+    <!-- Bootstrap 5 CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+    
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="css/style.css">
+    
+    <!-- Favicon -->
+    <link rel="icon" type="image/x-icon" href="assets/images/pakistan-flag-icon.ico">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar navbar-expand-lg navbar-dark fixed-top" id="mainNavbar">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="index.html">
+                <i class="fas fa-flag me-2 text-warning"></i>
+                <span class="fw-bold">Pakistan Zindabad</span>
+            </a>
+            
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item">
+                        <a class="nav-link active" href="index.html">
+                            <i class="fas fa-home me-1"></i>Home
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="history.html">
+                            <i class="fas fa-clock me-1"></i>History
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="leaders.html">
+                            <i class="fas fa-users me-1"></i>Leaders
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="symbols.html">
+                            <i class="fas fa-star me-1"></i>Symbols
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="gallery.html">
+                            <i class="fas fa-images me-1"></i>Gallery
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="wishes.html">
+                            <i class="fas fa-heart me-1"></i>Wishes
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="quiz.html">
+                            <i class="fas fa-question-circle me-1"></i>Quiz
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="contact.html">
+                            <i class="fas fa-envelope me-1"></i>Contact
+                        </a>
+                    </li>
+                    <li class="nav-item">
+                        <button class="btn btn-outline-warning btn-sm ms-2" id="themeToggle">
+                            <i class="fas fa-moon" id="themeIcon"></i>
+                        </button>
+                    </li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section" id="heroSection">
+        <div class="flag-animation"></div>
+        <div class="container text-center">
+            <div class="hero-content">
+                <h1 class="hero-title mb-4">
+                    <span class="text-white">Happy Independence Day</span><br>
+                    <span class="text-warning fw-bold">Pakistan Zindabad</span>
+                </h1>
+                
+                <div class="year-counter mb-4">
+                    <h2 class="text-white">
+                        <span id="yearsOfFreedom">78</span> Years of Freedom
+                    </h2>
+                </div>
+                
+                <div class="urdu-slogan mb-4">
+                    <h3 class="urdu-text text-warning">ایمان، اتحاد، قربانی</h3>
+                    <p class="text-white-50">Faith, Unity, Discipline</p>
+                </div>
+                
+                <div class="countdown-timer mb-4" id="countdownTimer">
+                    <h4 class="text-white mb-3">Countdown to 14 August 2026</h4>
+                    <div class="row justify-content-center">
+                        <div class="col-3 col-md-2">
+                            <div class="countdown-box">
+                                <span id="days">000</span>
+                                <small>Days</small>
+                            </div>
+                        </div>
+                        <div class="col-3 col-md-2">
+                            <div class="countdown-box">
+                                <span id="hours">00</span>
+                                <small>Hours</small>
+                            </div>
+                        </div>
+                        <div class="col-3 col-md-2">
+                            <div class="countdown-box">
+                                <span id="minutes">00</span>
+                                <small>Minutes</small>
+                            </div>
+                        </div>
+                        <div class="col-3 col-md-2">
+                            <div class="countdown-box">
+                                <span id="seconds">00</span>
+                                <small>Seconds</small>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                
+                <div class="anthem-controls mb-4">
+                    <button class="btn btn-warning btn-lg me-3" id="playAnthemBtn">
+                        <i class="fas fa-play me-2"></i>Play National Anthem
+                    </button>
+                    <button class="btn btn-outline-warning btn-lg" id="pauseAnthemBtn" style="display: none;">
+                        <i class="fas fa-pause me-2"></i>Pause Anthem
+                    </button>
+                </div>
+                
+                <div class="scroll-indicator">
+                    <i class="fas fa-chevron-down text-warning"></i>
+                </div>
+            </div>
+        </div>
+        
+        <!-- Audio Element -->
+        <audio id="nationalAnthem" preload="auto">
+            <source src="./assets/audio/Pakistan National Anthem (Rerecorded) _ New National Anthem _ Pakistan 75th Independence Day.mp3" type="audio/mpeg">
+            Your browser does not support the audio element.
+        </audio>
+    </section>
+
+    <!-- Quick Facts Section -->
+    <section class="py-5 bg-light">
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 mb-4">
+                    <div class="fact-card">
+                        <i class="fas fa-calendar-alt text-success fa-3x mb-3"></i>
+                        <h4>14 August 1947</h4>
+                        <p>Independence Day</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="fact-card">
+                        <i class="fas fa-users text-success fa-3x mb-3"></i>
+                        <h4>230+ Million</h4>
+                        <p>Population</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="fact-card">
+                        <i class="fas fa-map text-success fa-3x mb-3"></i>
+                        <h4>881,913 km²</h4>
+                        <p>Total Area</p>
+                    </div>
+                </div>
+                <div class="col-md-3 mb-4">
+                    <div class="fact-card">
+                        <i class="fas fa-city text-success fa-3x mb-3"></i>
+                        <h4>Islamabad</h4>
+                        <p>Capital City</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Featured Sections -->
+    <section class="py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <div class="feature-card h-100">
+                        <img src="assets/images/MEpOb6T28GWK.jpg" class="card-img-top" alt="Pakistan History">
+                        <div class="card-body">
+                            <h5 class="card-title">Our History</h5>
+                            <p class="card-text">Explore the journey from 1947 to present day with interactive timeline and historical milestones.</p>
+                            <a href="history.html" class="btn btn-success">Learn More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="feature-card h-100">
+                        <img src="assets/images/i1rL2KQokdg5.jpg" class="card-img-top" alt="National Leaders">
+                        <div class="card-body">
+                            <h5 class="card-title">National Leaders</h5>
+                            <p class="card-text">Meet the founding fathers and leaders who shaped Pakistan's destiny and independence.</p>
+                            <a href="leaders.html" class="btn btn-success">Discover</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <div class="feature-card h-100">
+                        <img src="assets/images/p5mmAkVswl4C.jpg" class="card-img-top" alt="National Symbols">
+                        <div class="card-body">
+                            <h5 class="card-title">National Symbols</h5>
+                            <p class="card-text">Discover the flag, anthem, national flower, animal, and bird that represent Pakistan.</p>
+                            <a href="symbols.html" class="btn btn-success">Explore</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-dark text-white py-5">
+        <div class="container">
+            <div class="row">
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-warning">Pakistan Zindabad</h5>
+                    <p class="urdu-text mb-2">ایمان، اتحاد، قربانی</p>
+                    <p class="text-white-50">Faith, Unity, Discipline</p>
+                    <p class="text-white-50">Celebrating 78 years of independence and freedom.</p>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-warning">Quick Links</h5>
+                    <ul class="list-unstyled">
+                        <li><a href="history.html" class="text-white-50 text-decoration-none">History</a></li>
+                        <li><a href="leaders.html" class="text-white-50 text-decoration-none">Leaders</a></li>
+                        <li><a href="symbols.html" class="text-white-50 text-decoration-none">Symbols</a></li>
+                        <li><a href="gallery.html" class="text-white-50 text-decoration-none">Gallery</a></li>
+                    </ul>
+                </div>
+                <div class="col-lg-4 mb-4">
+                    <h5 class="text-warning">Connect With Us</h5>
+                    <div class="social-links">
+                        <a href="#" class="text-warning me-3"><i class="fab fa-facebook fa-2x"></i></a>
+                        <a href="#" class="text-warning me-3"><i class="fab fa-twitter fa-2x"></i></a>
+                        <a href="#" class="text-warning me-3"><i class="fab fa-instagram fa-2x"></i></a>
+                        <a href="#" class="text-warning"><i class="fab fa-youtube fa-2x"></i></a>
+                    </div>
+                </div>
+            </div>
+            <hr class="my-4">
+            <div class="row align-items-center">
+                <div class="col-md-6">
+                    <p class="mb-0 text-white-50">&copy; 2025 Pakistan Independence Day Website:developed by khalil ahmed panhwer</p>
+                </div>
+                <div class="col-md-6 text-md-end">
+                    <p class="mb-0 text-white-50">Made with <i class="fas fa-heart text-danger"></i> for Pakistan</p>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Bootstrap 5 JS -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    
+    <!-- Custom JavaScript -->
+    <script src="js/script.js"></script>
+</body>
+</html>
+
